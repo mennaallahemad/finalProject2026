@@ -1,0 +1,88 @@
+.navbar-wrapper {
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+  margin: 20px auto;
+  width: 90%;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+}
+
+
+.navbar-logo {
+  font-weight: 900 !important;
+  font-size: 28px !important;
+  color: #111 !important;
+  text-decoration: none !important;
+}
+
+
+.right-group {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+
+.links-group {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  color: #000 !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
+  font-size: 20px !important;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #006400 !important;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-login, .btn-register {
+  padding: 10px 20px !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+  text-decoration: none !important;
+  transition: all 0.2s !important;
+}
+
+.btn-login {
+  border: 2px solid #111 !important;
+  color: #111 !important;
+  background-color: transparent !important;
+}
+
+.btn-login:hover {
+  background-color: #006400 !important;
+  color: white !important;
+  border-color: #006400 !important;
+}
+
+.btn-register {
+  background-color: #006400 !important;
+  color: white !important;
+  border: 2px solid #006400 !important;
+}
+
+.btn-register:hover {
+  background-color: white !important;
+  color: #006400 !important;
+}
